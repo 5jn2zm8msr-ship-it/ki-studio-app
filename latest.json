@@ -1,11 +1,12 @@
 {
-  "version": "5.1.20",
+  "version": "5.1.21",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.20.kiupdate",
-  "sha256": "9b56bcb71fd0e29556eb5b85a0d3082b93b5c98adde1fa0862217a58899a0f8c",
+  "datei": "updates/ki-studio-5.1.21.kiupdate",
+  "sha256": "e1647cb6c5c7cb8a1a1d9775d21de5b8da7048a90ea83872f4d16b2d743e22ae",
   "neu": [
-    "Salatschüssel: rundes Studio mit Hohlkehle, umschaltbar mit Asphalt",
-    "Farbe der Salatschüssel frei wählbar",
-    "Die Salatschüssel kommt auch mit nach Blender"
+    "Mit der Claude-App verbinden: ein Knopf statt Handarbeit",
+    "Die Verbindung bleibt nach Neustart und Update bestehen",
+    "Claude kann jetzt auch 3D-Modelle öffnen, drehen, beleuchten und umfärben",
+    "Salatschüssel mit viel weicherer Hohlkehle"
   ]
 }
