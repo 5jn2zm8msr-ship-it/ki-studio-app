@@ -1,11 +1,11 @@
 {
-  "version": "5.1.5",
+  "version": "5.1.6",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.5.kiupdate",
-  "sha256": "bbcd48fcdd14e651f6a91ff17c0ccddb78edef7cfebc8fdb718f67bd51f4e9fa",
+  "datei": "updates/ki-studio-5.1.6.kiupdate",
+  "sha256": "420feed8a67aecda15b895a7d35e8ff605c725cf48d6a24f0491faf210ad2eb6",
   "neu": [
-    "Direct Front und die anderen Ansichten: Übermalung und fertiges Bild gehen zusammen als Vorlage mit",
-    "Kürzerer Prompt, der dein Design genauer hält",
+    "Mehrere Ansichten auf einmal: zum Beispiel Front und Seite ankreuzen, ein Gesamtpreis, ein Start",
+    "Neue Ansichten nutzen Übermalung und fertiges Bild zusammen als Vorlage",
     "Claude beschreibt dein Design Teil für Teil (mit Claude-API-Schlüssel)"
   ]
 }
