@@ -1,9 +1,10 @@
 {
-  "version": "5.1.26",
+  "version": "5.1.27",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.26.kiupdate",
-  "sha256": "61e0d6cf56466ee52041e3ac5d4c4133238707d07f9a4f586bbb07b69e9634a4",
+  "datei": "updates/ki-studio-5.1.27.kiupdate",
+  "sha256": "914512b7a0079c08f0268875f917b6d91f6e6ddf962e93a3dc3636bdc30da32e",
   "neu": [
-    "Blueprint: neuer Schalter „Line drawing“ macht aus den Bildern eine Strichzeichnung, ohne KI und ohne Credits"
+    "iPad: Ebenenwerk läuft im Browser des iPads, der Mac ist der Server (KI-Studio, Reiter „iPad“)",
+    "Fingergesten: ein Finger dreht, zwei zoomen und schieben, Zwei-Finger-Tipp oder langes Drücken ist Rechtsklick"
   ]
 }
