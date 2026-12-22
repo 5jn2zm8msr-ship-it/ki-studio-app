@@ -1,10 +1,13 @@
 {
-  "version": "5.1.24",
+  "version": "5.1.25",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.24.kiupdate",
-  "sha256": "d7df1169159cf4ae96943b8f740b166b8966a5864b71f3db713749161fe70965",
+  "datei": "updates/ki-studio-5.1.25.kiupdate",
+  "sha256": "7d91d8a380ddcc3608547ab50e02927caad593133403e364d692283884592caa",
   "neu": [
-    "Send to Blender: Ambient Occlusion ist fest in die Farbtextur eingerechnet",
-    "Gilt auch für die gespeicherte GLB und zusammen mit einer Lackfarbe"
+    "iPhone (USDZ): Ambient Occlusion in Felgen, Radhäusern und Fugen deutlich stärker, ohne Flecken auf dem Lack",
+    "Boden und Hohlkehle passen nach dem Modellwechsel sofort zur Länge des Autos",
+    "Schnell hintereinander angeklickte Modelle: Das zuletzt gewählte bleibt",
+    "Sketch on Mesh: Striche gehen beim schnellen Modellwechsel nicht mehr verloren",
+    "Kein Neustart mehr, solange ein KI-Auftrag läuft"
   ]
 }
