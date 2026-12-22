@@ -1,10 +1,11 @@
 {
-  "version": "5.1.16",
+  "version": "5.1.17",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.16.kiupdate",
-  "sha256": "2acdc6ab521c5a93c354b0c011fe4809c2e96a53df694669ca28ab01051143f7",
+  "datei": "updates/ki-studio-5.1.17.kiupdate",
+  "sha256": "09e628d601fcf775420dc575af23290516d1698b319a78ba6aab83770d40b25e",
   "neu": [
-    "Nach einem Update sind deine offenen Bilder mit allen Ebenen wieder da",
-    "Auch dein 3D-Modell und alle Einstellungen bleiben"
+    "iPhone-Fotos (HEIC) öffnen und hineinziehen",
+    "Farbton/Sättigung (Cmd+U) auch nur für Gelb, Rot, Blau …",
+    "3D-Modell ansehen: Farbe ändern, Lack in jeder Farbe"
   ]
 }
