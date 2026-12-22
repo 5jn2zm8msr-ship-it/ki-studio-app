@@ -1,11 +1,11 @@
 {
-  "version": "5.1.18",
+  "version": "5.1.19",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.18.kiupdate",
-  "sha256": "0a8342a65f346285252cdf5aaa11bc4934094ddd9a317aada44887f989d26c33",
+  "datei": "updates/ki-studio-5.1.19.kiupdate",
+  "sha256": "0cee69061c31dda2f9d45b21b6b567b8007a28bff0768354498269d1be3109be",
   "neu": [
-    "Sketch on Mesh (Beta): direkt auf das 3D-Modell malen",
-    "Die Ansicht bleibt gleich, wenn du zwischen Modellen wechselst",
-    "Modellnamen werden nicht mehr abgeschnitten"
+    "Send to Blender: Der Asphaltboden kommt mit",
+    "Farbe ändern: Rückleuchten und Blinker behalten ihre Farbe",
+    "Reset Colors bringt die ursprünglichen Farben zurück"
   ]
 }
