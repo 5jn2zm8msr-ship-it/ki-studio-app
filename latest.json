@@ -1,11 +1,14 @@
 {
-  "version": "5.1.6",
+  "version": "5.1.7",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.6.kiupdate",
-  "sha256": "420feed8a67aecda15b895a7d35e8ff605c725cf48d6a24f0491faf210ad2eb6",
+  "datei": "updates/ki-studio-5.1.7.kiupdate",
+  "sha256": "d74b37f86edb5abfb278349df0536f25219d11d4bfca25308aa2f46e40692a27",
   "neu": [
-    "Mehrere Ansichten auf einmal: zum Beispiel Front und Seite ankreuzen, ein Gesamtpreis, ein Start",
-    "Neue Ansichten nutzen Übermalung und fertiges Bild zusammen als Vorlage",
-    "Claude beschreibt dein Design Teil für Teil (mit Claude-API-Schlüssel)"
+    "Showcar: ein Auto zum Ausprobieren ist eingebaut, einfach oben auf „3D“ klicken",
+    "3D-Modelle direkt im Bild drehen, als eigene Ebene mit durchsichtigem Schatten",
+    "Korrekturen nur auf das 3D-Modell: mit gedrückter Alt-Taste zwischen die zwei Ebenen klicken",
+    "Stimmungen Warm, Cold, High Contrast, Studio, Weiß und PNG, dazu Brennweite von 5 bis 250 mm",
+    "Sonne mit Stärke, Kelvin und Kugel zum Drehen, Regler für Glanz, Kontrast und Texturstärke",
+    "USDZ-Export fürs iPhone mit eingebackenem Bodenschatten"
   ]
 }
