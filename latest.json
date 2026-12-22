@@ -1,12 +1,12 @@
 {
-  "version": "5.1.1",
+  "version": "5.1.2",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.1.kiupdate",
-  "sha256": "bd250e82a3ed63cddbf1225bf2d02e0be64dd5ce6ed7092b99b7b82f0c37f2ec",
+  "datei": "updates/ki-studio-5.1.2.kiupdate",
+  "sha256": "6402cf38bec99ab0344fce7a8ddeac6e485f6560fc64a28e4a06453eaf998d50",
   "neu": [
-    "Ladebalken für KI-Aufträge, oben in der Leiste und im KI-Fenster",
-    "Prompt-Bausteine zum Anklicken und „Mit Claude ausformulieren“",
-    "Neue Tasten: Cmd+W Weichzeichner, Cmd+B horizontal spiegeln, Cmd+0 Ansicht 40 %",
-    "Verlegt: Dokument schließen auf Cmd+Umschalt+W, ganzes Bild auf Cmd+Umschalt+0"
+    "Die App heißt jetzt Ebenenwerk, das KI-Fenster heißt KI-Studio",
+    "KI-Studio aufgeräumt: größere Vorschaubilder, Startknopf immer sichtbar",
+    "Perspektive-Felder: Direct Front, Rear, Side, Top View und 3-4 Front, das Design soll gleich bleiben",
+    "KI-Bilder kommen im Format deines Canvas zurück"
   ]
 }
