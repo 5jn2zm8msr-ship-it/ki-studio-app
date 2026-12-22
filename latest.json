@@ -1,12 +1,12 @@
 {
-  "version": "5.1.8",
+  "version": "5.1.9",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.8.kiupdate",
-  "sha256": "932c7772730490c59d95f2e5b463a0af36ba343a9be3a6c6ace9e67f3835ee6a",
+  "datei": "updates/ki-studio-5.1.9.kiupdate",
+  "sha256": "9e2a6d4f7a043f64004fede3ec892764b02d907456f542d7d2f7eaef049d5f17",
   "neu": [
-    "Zwei Autos zum Testen eingebaut: 911 und 928, als Miniaturen unter KI-Studio → 3D ansehen",
-    "„+ Ebene darunter“: Ansicht samt Korrekturen als eigene Ebene ablegen und einfach weiterdrehen",
-    "„Send to iPhone (USDZ)“ und „Send to Blender (GLB)“ oben in KI-Studio",
-    "Der Knopf „3D“ dreht das Auto auch dann weiter, wenn eine Korrektur darüber ausgewählt ist"
+    "HDRI-Licht: Rotes Rathaus, Venice und Sonnige Straße",
+    "Umgebung ein- und ausblenden, Licht und Schatten bleiben",
+    "Ansicht als PNG speichern, auf Wunsch durchsichtig mit Schatten",
+    "Turntable: eine Umdrehung in 30 Sekunden"
   ]
 }
