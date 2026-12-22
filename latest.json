@@ -1,10 +1,11 @@
 {
-  "version": "5.1.30",
+  "version": "5.1.31",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.30.kiupdate",
-  "sha256": "970e01e162c4d51a52cf61c4b0ec2881d1b6724bbea0ab8ba97bdde18d61b884",
+  "datei": "updates/ki-studio-5.1.31.kiupdate",
+  "sha256": "611a087dafb9a9bd87731f6e9f740c36a24dccb870c07fc39b272af82dab9ef5",
   "neu": [
-    "Remesh (Beta): Die Reihen laufen paralleler und in gleichmäßigerem Abstand",
-    "Weniger Knicke im Netz, ruhigere Stoßfänger und Schweller"
+    "Remesh (Beta) mit neuem Verfahren: Die Reihen laufen durchgehend und in gleichem Abstand über das ganze Auto",
+    "Saubere, offene Radläufe, kaum noch Dreiecke, vollständige Außenspiegel",
+    "Klappt das neue Verfahren bei einem Modell nicht, greift automatisch das bisherige"
   ]
 }
