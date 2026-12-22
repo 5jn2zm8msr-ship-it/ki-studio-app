@@ -1,13 +1,14 @@
 {
-  "version": "5.1.14",
+  "version": "5.1.15",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.14.kiupdate",
-  "sha256": "811b2845d416540a8a6a01353761515cc9803b470939d09f9a48e28a873aa680",
+  "datei": "updates/ki-studio-5.1.15.kiupdate",
+  "sha256": "7894dc291b9332f40d078d211570804cdc30362d8051415700036abba42476c7",
   "neu": [
-    "Blueprint: Front View per Pfeil wählen, alle sechs Ansichten entstehen von selbst",
-    "Einzelne Felder drehen, freier Winkel mit Würfel, neue Anordnung",
-    "Blueprint schärfer (5760 × 3240 px) und Autos größer",
-    "Licht, Texturregler und Brennweite kommen aus 3D-Modell ansehen",
-    "Neue Canvas in 16:9, Regler ohne Zahlen, aktive Schalter blau"
+    "Proportion (Beta): Radstand länger oder kürzer, die Räder bleiben rund",
+    "Blueprint mit Maßen, größerer Front und größerem Heck",
+    "Freier Winkel rastet in gerade Ansichten ein, Front-Pfeile hellblau",
+    "3D-Modell ansehen und Canvas teilen sich alle Regler",
+    "Send to Blender mit HDRI, Licht, Kamera und Reglern",
+    "Meine Modelle: Rechtsklick zum Umbenennen"
   ]
 }
