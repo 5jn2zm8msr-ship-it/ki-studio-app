@@ -1,11 +1,11 @@
 {
-  "version": "5.1.19",
+  "version": "5.1.20",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.19.kiupdate",
-  "sha256": "0cee69061c31dda2f9d45b21b6b567b8007a28bff0768354498269d1be3109be",
+  "datei": "updates/ki-studio-5.1.20.kiupdate",
+  "sha256": "9b56bcb71fd0e29556eb5b85a0d3082b93b5c98adde1fa0862217a58899a0f8c",
   "neu": [
-    "Send to Blender: Der Asphaltboden kommt mit",
-    "Farbe ändern: Rückleuchten und Blinker behalten ihre Farbe",
-    "Reset Colors bringt die ursprünglichen Farben zurück"
+    "Salatschüssel: rundes Studio mit Hohlkehle, umschaltbar mit Asphalt",
+    "Farbe der Salatschüssel frei wählbar",
+    "Die Salatschüssel kommt auch mit nach Blender"
   ]
 }
