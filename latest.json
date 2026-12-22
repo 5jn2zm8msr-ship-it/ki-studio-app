@@ -1,10 +1,10 @@
 {
-  "version": "5.1.27",
+  "version": "5.1.28",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.27.kiupdate",
-  "sha256": "914512b7a0079c08f0268875f917b6d91f6e6ddf962e93a3dc3636bdc30da32e",
+  "datei": "updates/ki-studio-5.1.28.kiupdate",
+  "sha256": "10722d351545634094492b4c6cd4f738e7b3e52a66ec7a869481846416e6f432",
   "neu": [
-    "iPad: Ebenenwerk läuft im Browser des iPads, der Mac ist der Server (KI-Studio, Reiter „iPad“)",
-    "Fingergesten: ein Finger dreht, zwei zoomen und schieben, Zwei-Finger-Tipp oder langes Drücken ist Rechtsklick"
+    "Proportion: neuer Regler Dachhöhe, die Räder bleiben rund",
+    "Proportion und Sketch on Mesh sind keine Beta mehr"
   ]
 }
