@@ -1,12 +1,14 @@
 {
-  "version": "5.1.3",
+  "version": "5.1.4",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.3.kiupdate",
-  "sha256": "da1ea0041884e000450eda8e4b9fe7ff491f8b318b6eb847923df852b6c43cbc",
+  "datei": "updates/ki-studio-5.1.4.kiupdate",
+  "sha256": "97190597eefbcc9db91c4c7f72c697e19d4d6154f98f30ccf7bc21b571f95452",
   "neu": [
-    "Übermalte Flächen gelten jetzt als dein Design und sollen nicht mehr ersetzt werden",
-    "Neue Perspektive „Gleiche Ansicht“: Skizze oder Übermalung erst sauber ausarbeiten",
-    "Claude schreibt ausführliche Prompts, passend zum gewählten Modell",
-    "Vorschaubilder im KI-Studio mit zwei Fingern zoomen"
+    "AI Enhance: macht aus deinen Übermalungen ein realistisches Bild und behält deine Formen",
+    "Ränder füllen: setzt die Umgebung in leere Ränder fort",
+    "Entwürfe in 1K, dazu Render to 2K und 4K",
+    "Preis und Restguthaben vor jedem Auftrag",
+    "3D-Modelle laufen nur noch über Meshy",
+    "Vorschaubilder ordnen sich beim Zoomen neu an"
   ]
 }
