@@ -1,12 +1,10 @@
 {
-  "version": "5.1.23",
+  "version": "5.1.24",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.23.kiupdate",
-  "sha256": "8a9fa9176a0e69d6b7c30e5f2c89e6e2827ef3bbe2b5e97c00ca41cf764186e5",
+  "datei": "updates/ki-studio-5.1.24.kiupdate",
+  "sha256": "d7df1169159cf4ae96943b8f740b166b8966a5864b71f3db713749161fe70965",
   "neu": [
-    "Blueprint mit Bodenschatten wie in der 3D-Ansicht, abschaltbar",
-    "Beim Wechsel zwischen Modellen wippt nichts mehr",
-    "iPhone-Export mit eingerechneter Ambient Occlusion",
-    "Größere Lichtkugeln, Farbe ändern öffnet sich am Knopf"
+    "Send to Blender: Ambient Occlusion ist fest in die Farbtextur eingerechnet",
+    "Gilt auch für die gespeicherte GLB und zusammen mit einer Lackfarbe"
   ]
 }
