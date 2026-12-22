@@ -1,12 +1,12 @@
 {
-  "version": "5.1.21",
+  "version": "5.1.22",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.21.kiupdate",
-  "sha256": "e1647cb6c5c7cb8a1a1d9775d21de5b8da7048a90ea83872f4d16b2d743e22ae",
+  "datei": "updates/ki-studio-5.1.22.kiupdate",
+  "sha256": "6295c23fa583521e203e8a3c519e71d4f55c9e3d4db6dd053f0bb2fecde8ea59",
   "neu": [
-    "Mit der Claude-App verbinden: ein Knopf statt Handarbeit",
-    "Die Verbindung bleibt nach Neustart und Update bestehen",
-    "Claude kann jetzt auch 3D-Modelle öffnen, drehen, beleuchten und umfärben",
-    "Salatschüssel mit viel weicherer Hohlkehle"
+    "Ambient Occlusion: Felgen, Radhäuser und Einzüge werden dunkel, mit Slider",
+    "Alle vier Räder stehen auf dem Boden, 3 mm eingesunken",
+    "Blueprint übernimmt die Hintergrundfarbe aus dem Viewer",
+    "Symbole und mehr Abstand im 3D-Feld, Hohlkehle etwas fester"
   ]
 }
