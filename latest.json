@@ -1,11 +1,11 @@
 {
-  "version": "5.1.17",
+  "version": "5.1.18",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.17.kiupdate",
-  "sha256": "09e628d601fcf775420dc575af23290516d1698b319a78ba6aab83770d40b25e",
+  "datei": "updates/ki-studio-5.1.18.kiupdate",
+  "sha256": "0a8342a65f346285252cdf5aaa11bc4934094ddd9a317aada44887f989d26c33",
   "neu": [
-    "iPhone-Fotos (HEIC) öffnen und hineinziehen",
-    "Farbton/Sättigung (Cmd+U) auch nur für Gelb, Rot, Blau …",
-    "3D-Modell ansehen: Farbe ändern, Lack in jeder Farbe"
+    "Sketch on Mesh (Beta): direkt auf das 3D-Modell malen",
+    "Die Ansicht bleibt gleich, wenn du zwischen Modellen wechselst",
+    "Modellnamen werden nicht mehr abgeschnitten"
   ]
 }
