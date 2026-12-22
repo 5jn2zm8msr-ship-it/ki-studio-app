@@ -1,14 +1,10 @@
 {
-  "version": "5.1.15",
+  "version": "5.1.16",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.15.kiupdate",
-  "sha256": "7894dc291b9332f40d078d211570804cdc30362d8051415700036abba42476c7",
+  "datei": "updates/ki-studio-5.1.16.kiupdate",
+  "sha256": "2acdc6ab521c5a93c354b0c011fe4809c2e96a53df694669ca28ab01051143f7",
   "neu": [
-    "Proportion (Beta): Radstand länger oder kürzer, die Räder bleiben rund",
-    "Blueprint mit Maßen, größerer Front und größerem Heck",
-    "Freier Winkel rastet in gerade Ansichten ein, Front-Pfeile hellblau",
-    "3D-Modell ansehen und Canvas teilen sich alle Regler",
-    "Send to Blender mit HDRI, Licht, Kamera und Reglern",
-    "Meine Modelle: Rechtsklick zum Umbenennen"
+    "Nach einem Update sind deine offenen Bilder mit allen Ebenen wieder da",
+    "Auch dein 3D-Modell und alle Einstellungen bleiben"
   ]
 }
