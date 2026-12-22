@@ -15,7 +15,7 @@ Für Macs mit Apple-Chip (M1 oder neuer) ab macOS 12, etwa 74 MB.
 Die App sieht beim Start hier nach und meldet sich, wenn es etwas Neues gibt. Dann: **KI → Nach Updates suchen → Update laden → Jetzt neu starten**. Neu installieren musst du nur selten, die App sagt es dir dann.
 
 ### Gleich ausprobieren
-Nach der Installation zuerst das Update laden (siehe oben). Dann oben auf **„3D“** klicken: Das eingebaute Showcar erscheint im Bild und lässt sich drehen. Ein Konto brauchst du dafür nicht.
+Nach der Installation zuerst das Update laden (siehe oben). Dann oben auf **„3D“** klicken: Ein weißer 911 erscheint im Bild und lässt sich drehen. Den 928 findest du daneben unter „Modell ▾“ oder als Miniatur in **KI-Studio → 3D ansehen**. Ein Konto brauchst du dafür nicht.
 
 ### KI-Funktionen
 Malen, Ebenen, Filter und der 3D-Viewer funktionieren ohne Konto. Für Bilder und 3D-Modelle mit KI brauchst du eigene Zugänge, einzutragen unter **KI-Studio → Konten**:

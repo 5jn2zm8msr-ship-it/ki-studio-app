@@ -1,14 +1,12 @@
 {
-  "version": "5.1.7",
+  "version": "5.1.8",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.7.kiupdate",
-  "sha256": "d74b37f86edb5abfb278349df0536f25219d11d4bfca25308aa2f46e40692a27",
+  "datei": "updates/ki-studio-5.1.8.kiupdate",
+  "sha256": "932c7772730490c59d95f2e5b463a0af36ba343a9be3a6c6ace9e67f3835ee6a",
   "neu": [
-    "Showcar: ein Auto zum Ausprobieren ist eingebaut, einfach oben auf „3D“ klicken",
-    "3D-Modelle direkt im Bild drehen, als eigene Ebene mit durchsichtigem Schatten",
-    "Korrekturen nur auf das 3D-Modell: mit gedrückter Alt-Taste zwischen die zwei Ebenen klicken",
-    "Stimmungen Warm, Cold, High Contrast, Studio, Weiß und PNG, dazu Brennweite von 5 bis 250 mm",
-    "Sonne mit Stärke, Kelvin und Kugel zum Drehen, Regler für Glanz, Kontrast und Texturstärke",
-    "USDZ-Export fürs iPhone mit eingebackenem Bodenschatten"
+    "Zwei Autos zum Testen eingebaut: 911 und 928, als Miniaturen unter KI-Studio → 3D ansehen",
+    "„+ Ebene darunter“: Ansicht samt Korrekturen als eigene Ebene ablegen und einfach weiterdrehen",
+    "„Send to iPhone (USDZ)“ und „Send to Blender (GLB)“ oben in KI-Studio",
+    "Der Knopf „3D“ dreht das Auto auch dann weiter, wenn eine Korrektur darüber ausgewählt ist"
   ]
 }
