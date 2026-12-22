@@ -1,12 +1,14 @@
 {
-  "version": "5.1.9",
+  "version": "5.1.10",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.9.kiupdate",
-  "sha256": "9e2a6d4f7a043f64004fede3ec892764b02d907456f542d7d2f7eaef049d5f17",
+  "datei": "updates/ki-studio-5.1.10.kiupdate",
+  "sha256": "a928234c20c24cd2a92d6f1db5d2e22c92bddd68721d4fc49154020b1e925434",
   "neu": [
-    "HDRI-Licht: Rotes Rathaus, Venice und Sonnige Straße",
-    "Umgebung ein- und ausblenden, Licht und Schatten bleiben",
-    "Ansicht als PNG speichern, auf Wunsch durchsichtig mit Schatten",
-    "Turntable: eine Umdrehung in 30 Sekunden"
+    "Blueprint Generator: sechs Ansichten in einem Bild, aufteilen und an den 3D-Mesher",
+    "Meine Modelle: Bibliothek mit allen 3D-Modellen",
+    "3D-Leiste oben angedockt, dabei weiter malen, zoomen und schieben",
+    "Ausführliche Prompt-Bausteine mit neuen Umgebungen",
+    "Tonwertkorrektur mit Histogramm",
+    "Send to Blender öffnet Blender direkt"
   ]
 }
