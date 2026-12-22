@@ -1,13 +1,12 @@
 {
-  "version": "5.1.11",
+  "version": "5.1.12",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.11.kiupdate",
-  "sha256": "eb80eade6ab0e0fe91185a819f0de5469ddcbe314e0561923e0b713c4691550e",
+  "datei": "updates/ki-studio-5.1.12.kiupdate",
+  "sha256": "2dc36d53a661f92e1d33d506e0f0f4a73d11e0f278dd744d965c8db669b47063",
   "neu": [
-    "3D-Feld im Raster: Kamera, Licht, Sonne und Modell",
-    "Asphaltboden und dunkler Schatten unter Auto und Reifen",
-    "Zehn Lichtkugeln, HDRI-Drehung von 0 bis 360°, neue HDRIs Kiara Dawn und Himmel mit Wolken",
-    "Cmd+J dupliziert 3D-Ebenen: mehrere drehbare Autos im Bild",
-    "Kleiner: nur noch der 911 eingebaut, HDRIs in 1K"
+    "Blueprint aus einem 3D-Modell: sechs Ansichten sofort, ohne KI und ohne Credits",
+    "Blueprint auf eine Ebene legen, übermalen und wieder in die Ansichten aufteilen",
+    "Ansichten durch Ziehen oder Antippen tauschen, alle Bilder in 16:9",
+    "3D ansehen aufgeräumt: Auf Canvas drehen, neue Ebene, Export, Kreuz und Haken"
   ]
 }
