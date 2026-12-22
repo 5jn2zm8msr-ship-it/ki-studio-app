@@ -1,10 +1,11 @@
 {
-  "version": "5.1.28",
+  "version": "5.1.29",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.28.kiupdate",
-  "sha256": "10722d351545634094492b4c6cd4f738e7b3e52a66ec7a869481846416e6f432",
+  "datei": "updates/ki-studio-5.1.29.kiupdate",
+  "sha256": "4b65d66ef5ccb9a5ace57df9306280f68ff8729d3ed456b06f0a04c7be2fdcd5",
   "neu": [
-    "Proportion: neuer Regler Dachhöhe, die Räder bleiben rund",
-    "Proportion und Sketch on Mesh sind keine Beta mehr"
+    "Remesh (Beta): macht aus einem Modell einen leichten SubD-Käfig, fast nur aus Quads, mit Creases an harten Kanten",
+    "Beide Seiten spiegelgleich, runde Reifen, Felgen bleiben original",
+    "Send to Blender gibt den Käfig mit Subdivision Surface weiter"
   ]
 }
