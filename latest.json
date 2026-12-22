@@ -1,12 +1,13 @@
 {
-  "version": "5.1.13",
+  "version": "5.1.14",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.13.kiupdate",
-  "sha256": "2492d9495502a522df24cbee0ed81d6bd8adc12428b4a9d7dba59b2c4a5d0935",
+  "datei": "updates/ki-studio-5.1.14.kiupdate",
+  "sha256": "811b2845d416540a8a6a01353761515cc9803b470939d09f9a48e28a873aa680",
   "neu": [
-    "Blueprint aus einem 3D-Modell: sechs Ansichten sofort, ohne KI und ohne Credits",
-    "Blueprint auf eine Ebene legen, übermalen und wieder in die Ansichten aufteilen",
-    "Ansichten durch Ziehen oder Antippen tauschen, alle Bilder in 16:9",
-    "KI-Studio aufgeräumt: Visualisierung, Blueprint, 3D-Modell; Konten und Update rechts"
+    "Blueprint: Front View per Pfeil wählen, alle sechs Ansichten entstehen von selbst",
+    "Einzelne Felder drehen, freier Winkel mit Würfel, neue Anordnung",
+    "Blueprint schärfer (5760 × 3240 px) und Autos größer",
+    "Licht, Texturregler und Brennweite kommen aus 3D-Modell ansehen",
+    "Neue Canvas in 16:9, Regler ohne Zahlen, aktive Schalter blau"
   ]
 }
