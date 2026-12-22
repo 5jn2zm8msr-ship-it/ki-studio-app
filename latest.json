@@ -1,12 +1,12 @@
 {
-  "version": "5.1.22",
+  "version": "5.1.23",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.22.kiupdate",
-  "sha256": "6295c23fa583521e203e8a3c519e71d4f55c9e3d4db6dd053f0bb2fecde8ea59",
+  "datei": "updates/ki-studio-5.1.23.kiupdate",
+  "sha256": "8a9fa9176a0e69d6b7c30e5f2c89e6e2827ef3bbe2b5e97c00ca41cf764186e5",
   "neu": [
-    "Ambient Occlusion: Felgen, Radhäuser und Einzüge werden dunkel, mit Slider",
-    "Alle vier Räder stehen auf dem Boden, 3 mm eingesunken",
-    "Blueprint übernimmt die Hintergrundfarbe aus dem Viewer",
-    "Symbole und mehr Abstand im 3D-Feld, Hohlkehle etwas fester"
+    "Blueprint mit Bodenschatten wie in der 3D-Ansicht, abschaltbar",
+    "Beim Wechsel zwischen Modellen wippt nichts mehr",
+    "iPhone-Export mit eingerechneter Ambient Occlusion",
+    "Größere Lichtkugeln, Farbe ändern öffnet sich am Knopf"
   ]
 }
