@@ -1,11 +1,10 @@
 {
-  "version": "5.1.29",
+  "version": "5.1.30",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.29.kiupdate",
-  "sha256": "4b65d66ef5ccb9a5ace57df9306280f68ff8729d3ed456b06f0a04c7be2fdcd5",
+  "datei": "updates/ki-studio-5.1.30.kiupdate",
+  "sha256": "970e01e162c4d51a52cf61c4b0ec2881d1b6724bbea0ab8ba97bdde18d61b884",
   "neu": [
-    "Remesh (Beta): macht aus einem Modell einen leichten SubD-Käfig, fast nur aus Quads, mit Creases an harten Kanten",
-    "Beide Seiten spiegelgleich, runde Reifen, Felgen bleiben original",
-    "Send to Blender gibt den Käfig mit Subdivision Surface weiter"
+    "Remesh (Beta): Die Reihen laufen paralleler und in gleichmäßigerem Abstand",
+    "Weniger Knicke im Netz, ruhigere Stoßfänger und Schweller"
   ]
 }
