@@ -1,13 +1,9 @@
 {
-  "version": "5.1.25",
+  "version": "5.1.26",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.25.kiupdate",
-  "sha256": "7d91d8a380ddcc3608547ab50e02927caad593133403e364d692283884592caa",
+  "datei": "updates/ki-studio-5.1.26.kiupdate",
+  "sha256": "61e0d6cf56466ee52041e3ac5d4c4133238707d07f9a4f586bbb07b69e9634a4",
   "neu": [
-    "iPhone (USDZ): Ambient Occlusion in Felgen, Radhäusern und Fugen deutlich stärker, ohne Flecken auf dem Lack",
-    "Boden und Hohlkehle passen nach dem Modellwechsel sofort zur Länge des Autos",
-    "Schnell hintereinander angeklickte Modelle: Das zuletzt gewählte bleibt",
-    "Sketch on Mesh: Striche gehen beim schnellen Modellwechsel nicht mehr verloren",
-    "Kein Neustart mehr, solange ein KI-Auftrag läuft"
+    "Blueprint: neuer Schalter „Line drawing“ macht aus den Bildern eine Strichzeichnung, ohne KI und ohne Credits"
   ]
 }
