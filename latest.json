@@ -1,14 +1,13 @@
 {
-  "version": "5.1.10",
+  "version": "5.1.11",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.10.kiupdate",
-  "sha256": "a928234c20c24cd2a92d6f1db5d2e22c92bddd68721d4fc49154020b1e925434",
+  "datei": "updates/ki-studio-5.1.11.kiupdate",
+  "sha256": "eb80eade6ab0e0fe91185a819f0de5469ddcbe314e0561923e0b713c4691550e",
   "neu": [
-    "Blueprint Generator: sechs Ansichten in einem Bild, aufteilen und an den 3D-Mesher",
-    "Meine Modelle: Bibliothek mit allen 3D-Modellen",
-    "3D-Leiste oben angedockt, dabei weiter malen, zoomen und schieben",
-    "Ausführliche Prompt-Bausteine mit neuen Umgebungen",
-    "Tonwertkorrektur mit Histogramm",
-    "Send to Blender öffnet Blender direkt"
+    "3D-Feld im Raster: Kamera, Licht, Sonne und Modell",
+    "Asphaltboden und dunkler Schatten unter Auto und Reifen",
+    "Zehn Lichtkugeln, HDRI-Drehung von 0 bis 360°, neue HDRIs Kiara Dawn und Himmel mit Wolken",
+    "Cmd+J dupliziert 3D-Ebenen: mehrere drehbare Autos im Bild",
+    "Kleiner: nur noch der 911 eingebaut, HDRIs in 1K"
   ]
 }
