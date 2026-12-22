@@ -1,11 +1,12 @@
 {
-  "version": "5.1.32",
+  "version": "5.1.33",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.32.kiupdate",
-  "sha256": "f7eaefbeebb268900d9a7d506a94e3cee64e1b4b81ce314ce20971bbf0917a9b",
+  "datei": "updates/ki-studio-5.1.33.kiupdate",
+  "sha256": "b70337fd86274e251f21c90ec079a6e7e95d64052c72d0c7d555833160ba7114",
   "neu": [
-    "Remesh (Beta): Standard sind jetzt etwa 1.500 statt 3.000 Flächen",
-    "Das Raster richtet sich nach den Hauptlinien: Dach, Gürtellinie, Schweller, Radläufe, Haube und Stoßfänger",
-    "Kleinkram wie Wischer lenkt die Reihen weniger ab"
+    "Remesh (Beta): Standard sind jetzt etwa 750 statt 1.500 Flächen",
+    "Scheiben von Seite, Front und Heck liegen als eigene Flächen auf der Karosserie",
+    "In Blender sind die Scheiben ein eigenes Objekt „Fenster“ mit Shrinkwrap",
+    "Fällt das Raster an einer Stelle ein, rechnet der Remesh von selbst neu"
   ]
 }
