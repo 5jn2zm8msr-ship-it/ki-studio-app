@@ -1,12 +1,12 @@
 {
-  "version": "5.1.2",
+  "version": "5.1.3",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.2.kiupdate",
-  "sha256": "6402cf38bec99ab0344fce7a8ddeac6e485f6560fc64a28e4a06453eaf998d50",
+  "datei": "updates/ki-studio-5.1.3.kiupdate",
+  "sha256": "da1ea0041884e000450eda8e4b9fe7ff491f8b318b6eb847923df852b6c43cbc",
   "neu": [
-    "Die App heißt jetzt Ebenenwerk, das KI-Fenster heißt KI-Studio",
-    "KI-Studio aufgeräumt: größere Vorschaubilder, Startknopf immer sichtbar",
-    "Perspektive-Felder: Direct Front, Rear, Side, Top View und 3-4 Front, das Design soll gleich bleiben",
-    "KI-Bilder kommen im Format deines Canvas zurück"
+    "Übermalte Flächen gelten jetzt als dein Design und sollen nicht mehr ersetzt werden",
+    "Neue Perspektive „Gleiche Ansicht“: Skizze oder Übermalung erst sauber ausarbeiten",
+    "Claude schreibt ausführliche Prompts, passend zum gewählten Modell",
+    "Vorschaubilder im KI-Studio mit zwei Fingern zoomen"
   ]
 }
