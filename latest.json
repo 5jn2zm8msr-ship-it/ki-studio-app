@@ -1,11 +1,14 @@
 {
-  "version": "5.1.39",
+  "version": "5.1.40",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.39.kiupdate",
-  "sha256": "14c39e65b317c57c49fde8a790f4614b42f0b22b9a936766b26a0e05c3bf3e0f",
+  "datei": "updates/ki-studio-5.1.40.kiupdate",
+  "sha256": "c1c26c9d6d4e91d9524d62b8dacb3b1f729f23ffc8cf1b0ba24b28a56c26d247",
   "neu": [
-    "Neue Oberfläche für das Handy: Pipette, Pinsel und Füllwerkzeug liegen unten, alle Fenster passen auf den Bildschirm",
-    "Low Poly wird nach dem Umrechnen sofort gezeigt",
-    "Eigene 3D-Modelle werden auch in Safari sicher gespeichert"
+    "Der Mac als Cloud: Modelle und offene Bilder erscheinen im selben WLAN auf iPhone und iPad, und umgekehrt",
+    "Weiterarbeiten: ein Bild am iPad beginnen und am Mac weitermachen",
+    "In AR ansehen: Modell auf dem iPhone direkt in den Raum stellen",
+    "Darstellung unten im Viewer: Textur, Neutral, Zwei Farben, Zebra, Box, Gitternetz",
+    "Feinerer Asphalt, Hohlkehle mit Slider von matt bis Glanz",
+    "Exportieren steht jetzt ganz unten im Menü: Bild, 3D als .usdz, 3D to Blender"
   ]
 }
