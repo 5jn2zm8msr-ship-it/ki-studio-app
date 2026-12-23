@@ -1,13 +1,11 @@
 {
-  "version": "5.1.35",
+  "version": "5.1.36",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.35.kiupdate",
-  "sha256": "623882ea765de6631f69b7b8cd83aa6c7a9d3e998574d521b9a03a2a96c24cf3",
+  "datei": "updates/ki-studio-5.1.36.kiupdate",
+  "sha256": "d8dacc9f299ed823c0242b993ed3f97362a9d2ebd615033a06b93ffd5d460fb3",
   "neu": [
-    "Low Poly: Scheiben ohne Zacken, Schweller und Gitter durchgehend dunkel",
-    "Low Poly: Creases an Ecken kommen in Blender an",
-    "3D lokal (Beta): bis zu drei Versuche, der beste wird mit deinen Bildern ermittelt",
-    "3D lokal (Beta): auf Wunsch danach gleich Low Poly Quads",
-    "3D lokal (Beta): vergleicht auch Modelle von Meshy mit deinen Bildern"
+    "3D lokal (Beta): „Farben aus deinen Ansichten“ legt deine Bilder auf die Textur, Kanten und Leuchten werden schärfer",
+    "3D lokal (Beta): auf Wunsch automatisch nach dem Berechnen",
+    "3D lokal (Beta): Knöpfe sind besser zu erkennen"
   ]
 }
