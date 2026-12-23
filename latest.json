@@ -1,14 +1,9 @@
 {
-  "version": "5.1.40",
+  "version": "5.1.41",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.40.kiupdate",
-  "sha256": "c1c26c9d6d4e91d9524d62b8dacb3b1f729f23ffc8cf1b0ba24b28a56c26d247",
+  "datei": "updates/ki-studio-5.1.41.kiupdate",
+  "sha256": "62da25e4733063ad6530fdd484cc5b27567a2cd34a30b4912e7975d48c49e8c0",
   "neu": [
-    "Der Mac als Cloud: Modelle und offene Bilder erscheinen im selben WLAN auf iPhone und iPad, und umgekehrt",
-    "Weiterarbeiten: ein Bild am iPad beginnen und am Mac weitermachen",
-    "In AR ansehen: Modell auf dem iPhone direkt in den Raum stellen",
-    "Darstellung unten im Viewer: Textur, Neutral, Zwei Farben, Zebra, Box, Gitternetz",
-    "Feinerer Asphalt, Hohlkehle mit Slider von matt bis Glanz",
-    "Exportieren steht jetzt ganz unten im Menü: Bild, 3D als .usdz, 3D to Blender"
+    "3D lokal (Beta): Die Installation bricht nicht mehr mit „No module named 'natten'“ ab. Bitte noch einmal auf „Installieren“ klicken, bereits Geladenes bleibt erhalten."
   ]
 }
