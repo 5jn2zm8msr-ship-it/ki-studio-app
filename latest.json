@@ -1,11 +1,10 @@
 {
-  "version": "5.1.36",
+  "version": "5.1.37",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.36.kiupdate",
-  "sha256": "d8dacc9f299ed823c0242b993ed3f97362a9d2ebd615033a06b93ffd5d460fb3",
+  "datei": "updates/ki-studio-5.1.37.kiupdate",
+  "sha256": "f7aac68579ca4feaac35d87fbaa6270a20eecda3843285f410663243fe2bc898",
   "neu": [
-    "3D lokal (Beta): „Farben aus deinen Ansichten“ legt deine Bilder auf die Textur, Kanten und Leuchten werden schärfer",
-    "3D lokal (Beta): auf Wunsch automatisch nach dem Berechnen",
-    "3D lokal (Beta): Knöpfe sind besser zu erkennen"
+    "Low Poly: Die dunklen Flächen haben ruhigere Umrisse, zum Beispiel an Stoßfänger, Steinschlagschutz und Heckgitter",
+    "Low Poly: Bei schwarzen Autos werden Scheiben und Lufteinlässe jetzt richtig erkannt. In Blender sind sie heller als der Lack"
   ]
 }
