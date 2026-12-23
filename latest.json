@@ -1,10 +1,11 @@
 {
-  "version": "5.1.38",
+  "version": "5.1.39",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.38.kiupdate",
-  "sha256": "b848ffd700dc150f4240d1a7d91a66351f8d5844819264c01e8b34dd465bcd52",
+  "datei": "updates/ki-studio-5.1.39.kiupdate",
+  "sha256": "14c39e65b317c57c49fde8a790f4614b42f0b22b9a936766b26a0e05c3bf3e0f",
   "neu": [
-    "Low Poly: Stoßfängerhörner, Nebelscheinwerfer und Auspuffrohre sind vollständig und sitzen sauber auf der Karosserie, ohne Fransen",
-    "Low Poly: Leuchten vorne und hinten werden vollständig erkannt, zum Beispiel das Leuchtenband des 928, auch bei schwarzen Autos"
+    "Neue Oberfläche für das Handy: Pipette, Pinsel und Füllwerkzeug liegen unten, alle Fenster passen auf den Bildschirm",
+    "Low Poly wird nach dem Umrechnen sofort gezeigt",
+    "Eigene 3D-Modelle werden auch in Safari sicher gespeichert"
   ]
 }
