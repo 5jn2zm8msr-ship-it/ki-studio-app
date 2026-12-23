@@ -1,10 +1,10 @@
 {
-  "version": "5.1.37",
+  "version": "5.1.38",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.37.kiupdate",
-  "sha256": "f7aac68579ca4feaac35d87fbaa6270a20eecda3843285f410663243fe2bc898",
+  "datei": "updates/ki-studio-5.1.38.kiupdate",
+  "sha256": "b848ffd700dc150f4240d1a7d91a66351f8d5844819264c01e8b34dd465bcd52",
   "neu": [
-    "Low Poly: Die dunklen Flächen haben ruhigere Umrisse, zum Beispiel an Stoßfänger, Steinschlagschutz und Heckgitter",
-    "Low Poly: Bei schwarzen Autos werden Scheiben und Lufteinlässe jetzt richtig erkannt. In Blender sind sie heller als der Lack"
+    "Low Poly: Stoßfängerhörner, Nebelscheinwerfer und Auspuffrohre sind vollständig und sitzen sauber auf der Karosserie, ohne Fransen",
+    "Low Poly: Leuchten vorne und hinten werden vollständig erkannt, zum Beispiel das Leuchtenband des 928, auch bei schwarzen Autos"
   ]
 }
