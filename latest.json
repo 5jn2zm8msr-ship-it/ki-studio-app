@@ -1,17 +1,13 @@
 {
-  "version": "5.1.42",
+  "version": "5.1.43",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.42.kiupdate",
-  "sha256": "f0a04db4c2bba830bd0b49701a487ed11084f515d19186face511cd2cc587a6b",
+  "datei": "updates/ki-studio-5.1.43.kiupdate",
+  "sha256": "3f300a09ced1799a73b8b891d37e416086b8ba6b707f8736a7c993d673796aff",
   "neu": [
-    "Neue Oberfläche: oben links zwischen Ebenenwerk und KI-Studio wechseln, Übersicht mit allen Schritten",
-    "Visualisierung (Beta): Studio, Asphalt, Salatschüssel oder Wald, mit HDRIs (auch eigenen), Sonne und Nebel",
-    "Driving Car (Beta): Räder lösen und losfahren. Animation (Beta): 5 bis 20 Sekunden als MP4 aufnehmen",
-    "3D Viewer: Teile anklicken und ausblenden, Vollbild, Turntable auf der Leertaste, Ansichten Textur bis Gitternetz",
-    "Proportion: Radstand, Dachhöhe, Breite, Überhänge, BOF-Maß, Bodenfreiheit und Bodyside Delta mit Vorher/Nachher",
-    "Bibliothek: aktives Modell oben, ganzer Modell-Ordner, Umbenennen, Front festlegen",
-    "Session speichern und auf einem anderen Rechner öffnen. Import und Export: GLB, FBX, OBJ, STL",
-    "Blender: Auto, Umgebung und Licht kommen an wie im Fenster. Add-on schickt Modelle zurück",
-    "2D to 3D: Ebenen per Drag and Drop auf die Ansichten ziehen"
+    "Driving Settings unten rechts im Bild: Räder lösen, Start und Pause, Home zurück an den Start",
+    "Frei fahren mit W, A, S und D. Ohne Taste bleibt das Auto stehen",
+    "Feldweg mit Bodenwellen und Schlaglöchern, wählbar unter Umgebung beim Wald",
+    "Zauberstab wie in Photoshop: Toleranz, benachbart, alle Ebenen, weiche Kanten",
+    "Ladebalken, wenn im Hintergrund gearbeitet wird"
   ]
 }
