@@ -1,12 +1,13 @@
 {
-  "version": "5.1.33",
+  "version": "5.1.34",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.33.kiupdate",
-  "sha256": "b70337fd86274e251f21c90ec079a6e7e95d64052c72d0c7d555833160ba7114",
+  "datei": "updates/ki-studio-5.1.34.kiupdate",
+  "sha256": "5623e634702b15ef218c6677a7ad7eb8aea41c535a86d51ad04dd983a2954c10",
   "neu": [
-    "Remesh (Beta): Standard sind jetzt etwa 750 statt 1.500 Flächen",
-    "Scheiben von Seite, Front und Heck liegen als eigene Flächen auf der Karosserie",
-    "In Blender sind die Scheiben ein eigenes Objekt „Fenster“ mit Shrinkwrap",
-    "Fällt das Raster an einer Stelle ein, rechnet der Remesh von selbst neu"
+    "Mesh to Low Poly (Beta): macht aus einem dichten 3D-Modell ein leichtes Quad-Modell mit durchlaufenden Reihen, eingebauten Scheiben und zwei Farben. Rechnet ganz auf deinem Rechner",
+    "Das kleine Viereck unten rechts im 3D-Viewer erzeugt das Quad Mesh im Hintergrund, mit Ladebalken",
+    "Send to Blender: Body, Reifen, Felgen und Spiegel als eigene Teile mit Mirror und Subdivision Surface, Farben als Lack und Schwarz",
+    "3D lokal (Beta): 3D-Modell aus vier Ansichten oder einem Bild, direkt auf deinem Mac, ohne Meshy und ohne Credits. Braucht Xcode und rund 50 GB Platz",
+    "Behoben: Ein Blueprint als eigenes Dokument teilt sich wieder von selbst auf, und ohne Blender wartet „Send to Blender“ nicht mehr"
   ]
 }
