@@ -1,13 +1,11 @@
 {
-  "version": "5.1.43",
+  "version": "5.1.44",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.43.kiupdate",
-  "sha256": "3f300a09ced1799a73b8b891d37e416086b8ba6b707f8736a7c993d673796aff",
+  "datei": "updates/ki-studio-5.1.44.kiupdate",
+  "sha256": "e945c786b1a9f3d8b85c97970c5d6e2843216c583969d8d723d87da6882b872d",
   "neu": [
-    "Driving Settings unten rechts im Bild: Räder lösen, Start und Pause, Home zurück an den Start",
-    "Frei fahren mit W, A, S und D. Ohne Taste bleibt das Auto stehen",
-    "Feldweg mit Bodenwellen und Schlaglöchern, wählbar unter Umgebung beim Wald",
-    "Zauberstab wie in Photoshop: Toleranz, benachbart, alle Ebenen, weiche Kanten",
-    "Ladebalken, wenn im Hintergrund gearbeitet wird"
+    "Neu in der Visualisierung: der Nürburgring von der T13 bis Hatzenbach",
+    "Dort fahren mit W, A, S, D oder mit dem Tempo-Regler von selbst der Straße nach",
+    "Zwei Startplätze: Sabine-Schmitz-Kurve und T13"
   ]
 }
