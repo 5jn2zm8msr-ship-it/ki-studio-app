@@ -1,9 +1,17 @@
 {
-  "version": "5.1.41",
+  "version": "5.1.42",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.41.kiupdate",
-  "sha256": "62da25e4733063ad6530fdd484cc5b27567a2cd34a30b4912e7975d48c49e8c0",
+  "datei": "updates/ki-studio-5.1.42.kiupdate",
+  "sha256": "f0a04db4c2bba830bd0b49701a487ed11084f515d19186face511cd2cc587a6b",
   "neu": [
-    "3D lokal (Beta): Die Installation bricht nicht mehr mit „No module named 'natten'“ ab. Bitte noch einmal auf „Installieren“ klicken, bereits Geladenes bleibt erhalten."
+    "Neue Oberfläche: oben links zwischen Ebenenwerk und KI-Studio wechseln, Übersicht mit allen Schritten",
+    "Visualisierung (Beta): Studio, Asphalt, Salatschüssel oder Wald, mit HDRIs (auch eigenen), Sonne und Nebel",
+    "Driving Car (Beta): Räder lösen und losfahren. Animation (Beta): 5 bis 20 Sekunden als MP4 aufnehmen",
+    "3D Viewer: Teile anklicken und ausblenden, Vollbild, Turntable auf der Leertaste, Ansichten Textur bis Gitternetz",
+    "Proportion: Radstand, Dachhöhe, Breite, Überhänge, BOF-Maß, Bodenfreiheit und Bodyside Delta mit Vorher/Nachher",
+    "Bibliothek: aktives Modell oben, ganzer Modell-Ordner, Umbenennen, Front festlegen",
+    "Session speichern und auf einem anderen Rechner öffnen. Import und Export: GLB, FBX, OBJ, STL",
+    "Blender: Auto, Umgebung und Licht kommen an wie im Fenster. Add-on schickt Modelle zurück",
+    "2D to 3D: Ebenen per Drag and Drop auf die Ansichten ziehen"
   ]
 }
