@@ -1,11 +1,15 @@
 {
-  "version": "5.1.44",
+  "version": "5.1.46",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.44.kiupdate",
-  "sha256": "e945c786b1a9f3d8b85c97970c5d6e2843216c583969d8d723d87da6882b872d",
+  "datei": "updates/ki-studio-5.1.46.kiupdate",
+  "sha256": "2d370ac85dd6cb8841acd071bf93d4a92342337844b33477661c2ca6f30f6f74",
   "neu": [
-    "Neu in der Visualisierung: der Nürburgring von der T13 bis Hatzenbach",
-    "Dort fahren mit W, A, S, D oder mit dem Tempo-Regler von selbst der Straße nach",
-    "Zwei Startplätze: Sabine-Schmitz-Kurve und T13"
+    "Neuer 3D-Viewer (Beta, Knopf „WebGPU“ im 3D Viewer) mit Studio, Asphalt, Malibu, Wald und Alpenpass",
+    "Wetter: Regler für Regen, im Wald und am Alpenpass auch langsam rieselnder Schnee",
+    "Neuer Startbildschirm mit Film",
+    "Alpenpass und Malibu Beach in der Visualisierung, Bibliothek für Umgebungen",
+    "Lackkugeln mit Uni, Metallic, Perleffekt und Matt, Autos duplizieren",
+    "Kamera: Handkamera, Vignette, Grain, Tiefenunschärfe",
+    "Einige HDRIs werden beim ersten Benutzen einmal aus dem Internet geladen"
   ]
 }
