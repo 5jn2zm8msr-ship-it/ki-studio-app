@@ -1,9 +1,10 @@
 {
-  "version": "5.1.50",
+  "version": "5.1.51",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.50.kiupdate",
-  "sha256": "0f906025dcda08c7052ca4699cfd60cdebd666b0e76a377d89634483b1abb763",
+  "datei": "updates/ki-studio-5.1.51.kiupdate",
+  "sha256": "ba374c7a03633c39a3540ba3c6b095e9336ae4980a8e3963b2c2b6e247150312",
   "neu": [
+    "Schnee: Die Reifenspuren passen jetzt zu Spurbreite, Radstand und Reifen jedes Autos",
     "Neue Visualisierung GPU mit Studio, Asphalt, Malibu, Wald, Alpenpass, Nürburgring und Salatschüssel",
     "Neue Bedienung: Modell, Umgebung, Wetter, Kamera und Fahren unten im Bild, im Vollbild aus Glas",
     "Fahren mit Schaltung P, R, N, D und Tempo-Regler, weicheres Gas, Bremsen und Lenken",
