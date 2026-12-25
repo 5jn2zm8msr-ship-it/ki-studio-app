@@ -1,9 +1,15 @@
 {
-  "version": "5.1.51",
+  "version": "5.1.52",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.51.kiupdate",
-  "sha256": "ba374c7a03633c39a3540ba3c6b095e9336ae4980a8e3963b2c2b6e247150312",
+  "datei": "updates/ki-studio-5.1.52.kiupdate",
+  "sha256": "e4b07b20a14a50eab36317ba6bd7499140d64365ec04b2e89d5ef46cf3071ec7",
   "neu": [
+    "Alpenpass: schroffe Berge mit harten Schatten, Mauer aus echten einzelnen Steinen, feuchte Straße ohne Pfützen",
+    "Wald: lichter, natürlichere Farben, ferne Bäume mit Tiefe, neuer Himmel",
+    "Kamera: Gegenlicht, Gruppe Licht und Schatten, Pause-Knopf bei Kamerafahrten, schnellere Pfeiltasten",
+    "Asphalt läuft weich in die Berge aus",
+    "Glanz, Kontrast und Textur gelten nur noch für das aktive Auto",
+    "Vorschaubilder in 2D und 2D zu 3D in 16:9",
     "Schnee: Die Reifenspuren passen jetzt zu Spurbreite, Radstand und Reifen jedes Autos",
     "Neue Visualisierung GPU mit Studio, Asphalt, Malibu, Wald, Alpenpass, Nürburgring und Salatschüssel",
     "Neue Bedienung: Modell, Umgebung, Wetter, Kamera und Fahren unten im Bild, im Vollbild aus Glas",
