@@ -1,15 +1,16 @@
 {
-  "version": "5.1.46",
+  "version": "5.1.50",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.46.kiupdate",
-  "sha256": "2d370ac85dd6cb8841acd071bf93d4a92342337844b33477661c2ca6f30f6f74",
+  "datei": "updates/ki-studio-5.1.50.kiupdate",
+  "sha256": "0f906025dcda08c7052ca4699cfd60cdebd666b0e76a377d89634483b1abb763",
   "neu": [
-    "Neuer 3D-Viewer (Beta, Knopf „WebGPU“ im 3D Viewer) mit Studio, Asphalt, Malibu, Wald und Alpenpass",
-    "Wetter: Regler für Regen, im Wald und am Alpenpass auch langsam rieselnder Schnee",
-    "Neuer Startbildschirm mit Film",
-    "Alpenpass und Malibu Beach in der Visualisierung, Bibliothek für Umgebungen",
-    "Lackkugeln mit Uni, Metallic, Perleffekt und Matt, Autos duplizieren",
-    "Kamera: Handkamera, Vignette, Grain, Tiefenunschärfe",
-    "Einige HDRIs werden beim ersten Benutzen einmal aus dem Internet geladen"
+    "Neue Visualisierung GPU mit Studio, Asphalt, Malibu, Wald, Alpenpass, Nürburgring und Salatschüssel",
+    "Neue Bedienung: Modell, Umgebung, Wetter, Kamera und Fahren unten im Bild, im Vollbild aus Glas",
+    "Fahren mit Schaltung P, R, N, D und Tempo-Regler, weicheres Gas, Bremsen und Lenken",
+    "Wetter: Regen, Schnee, Nebel und Tageszeit bis in die Nacht",
+    "Carporn: acht Kamerafahrten, dazu der Regler Punchy und überall ein Knopf Standard",
+    "Fotos und Videos aus der Visualisierung in 16:9",
+    "Mehr Übergabe an Blender: Lack, Wetter, Licht und weitere Autos",
+    "Das 3D-Bild ist jetzt am Mac von Anfang an auf Maximum gestellt"
   ]
 }
