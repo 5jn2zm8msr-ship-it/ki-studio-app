@@ -1,10 +1,12 @@
 {
-  "version": "5.1.56",
+  "version": "6.0.0",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.56.kiupdate",
-  "sha256": "8d01fb87932577f7f563d86afad8184f43520b79597e0ba55c8df723dc094114",
+  "datei": "updates/ki-studio-6.0.0.kiupdate",
+  "sha256": "379e6fd6d89103d41fa2134489eaf9cf33f5af8239a95d7435ab65d860bd8d37",
   "neu": [
-    "Neuer Startfilm: von der Skizze über das 3D-Modell bis nach Malibu",
-    "Malibu: Surfhütte, Sitzecke und Reifenspuren im Sand"
+    "Malibu ausgebaut: Surfhütte mit Strohdach, Klohaus, Laternen, neuer Parkplatz und Durchgänge zum Strand",
+    "Apple Vision Pro: Auto und Welt in der Brille ansehen",
+    "iPhone: Wald, Malibu und Alpenpass laden leichter",
+    "Startbildschirm aufgeräumt, seltene Welten unter Weitere Welten"
   ]
 }
