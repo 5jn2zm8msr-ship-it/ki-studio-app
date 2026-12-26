@@ -1,10 +1,10 @@
 {
-  "version": "5.1.55",
+  "version": "5.1.56",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.55.kiupdate",
-  "sha256": "c2aa92bbcbeca04ea1f934332bd546cd68cdb2b3da71b84d24a798b9838d9cd9",
+  "datei": "updates/ki-studio-5.1.56.kiupdate",
+  "sha256": "8d01fb87932577f7f563d86afad8184f43520b79597e0ba55c8df723dc094114",
   "neu": [
-    "Alpenpass, Wald und Malibu: Ladebild mit fahrendem Auto, dann baut sich die Welt von Grau zur fertigen Oberfläche auf",
-    "Alpenpass und Malibu bauen sich deutlich schneller auf"
+    "Neuer Startfilm: von der Skizze über das 3D-Modell bis nach Malibu",
+    "Malibu: Surfhütte, Sitzecke und Reifenspuren im Sand"
   ]
 }
