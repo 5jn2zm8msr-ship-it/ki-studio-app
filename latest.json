@@ -1,16 +1,17 @@
 {
-  "version": "5.1.53",
+  "version": "5.1.54",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.53.kiupdate",
-  "sha256": "67787be4cae0576b7dae0ec56d07e90f33ac5c0810086460a7d7fef248ce05a7",
+  "datei": "updates/ki-studio-5.1.54.kiupdate",
+  "sha256": "e9b0a3d73715945b5dc1cfe727cc5b0028e6a12d6eb3d80a4086d0630a076775",
   "neu": [
-    "Export für Apple: Fenster mit zwei Varianten, echtes Umgebungslicht oder Licht, Schatten und Spiegelungen fest eingebaut",
-    "Leuchtende Teile und Displays beleuchten im Export ihre Umgebung",
-    "Neuer Ort: Tokio bei Nacht mit Läden, Neonlicht und nasser Straße",
-    "Neuer Ort: Wüste",
-    "Audi Rosemeyer in der Bibliothek, dazu Scheibentönung und Lichter",
-    "Ruhigere Spiegelungen am ganzen Auto",
-    "Startseite mit drei Bereichen: Automotive, Architektur, Produktdesign",
-    "Der 911 Low Poly und die Wüste laden beim ersten Benutzen nach, dafür einmal online sein"
+    "Berg: Mauer mit echter Tiefe, Verkehrsschilder, runde Kurven und natürlichere Hänge",
+    "Malibu: große Dattelpalmen, Strandhäuser, Villen am Hang, Felsen, Motorboote und Graffiti",
+    "Tokio: japanische Ladenschilder in vielen Größen, leuchtende Laternen, mehr Leben an den Fenstern",
+    "Autos stehen in allen Welten fest auf dem Boden, auch selbst geladene",
+    "Tiefenschärfe wirkt vor und hinter dem Auto",
+    "Neuer Regler Atmosphäre, Nebel zieht in Schwaden",
+    "Neu unter Umgebung: Lensflares in zwölf Arten und Bloom, dazu Foto-Modus und Straßenleben",
+    "Autos tauschen während der Fahrt: erst zurück an den Start",
+    "Der Audi Rosemeyer lädt beim ersten Benutzen nach, dafür einmal online sein"
   ]
 }
