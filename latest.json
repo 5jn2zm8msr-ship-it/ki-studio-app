@@ -1,17 +1,10 @@
 {
-  "version": "5.1.54",
+  "version": "5.1.55",
   "huelle": 1,
-  "datei": "updates/ki-studio-5.1.54.kiupdate",
-  "sha256": "e9b0a3d73715945b5dc1cfe727cc5b0028e6a12d6eb3d80a4086d0630a076775",
+  "datei": "updates/ki-studio-5.1.55.kiupdate",
+  "sha256": "c2aa92bbcbeca04ea1f934332bd546cd68cdb2b3da71b84d24a798b9838d9cd9",
   "neu": [
-    "Berg: Mauer mit echter Tiefe, Verkehrsschilder, runde Kurven und natürlichere Hänge",
-    "Malibu: große Dattelpalmen, Strandhäuser, Villen am Hang, Felsen, Motorboote und Graffiti",
-    "Tokio: japanische Ladenschilder in vielen Größen, leuchtende Laternen, mehr Leben an den Fenstern",
-    "Autos stehen in allen Welten fest auf dem Boden, auch selbst geladene",
-    "Tiefenschärfe wirkt vor und hinter dem Auto",
-    "Neuer Regler Atmosphäre, Nebel zieht in Schwaden",
-    "Neu unter Umgebung: Lensflares in zwölf Arten und Bloom, dazu Foto-Modus und Straßenleben",
-    "Autos tauschen während der Fahrt: erst zurück an den Start",
-    "Der Audi Rosemeyer lädt beim ersten Benutzen nach, dafür einmal online sein"
+    "Alpenpass, Wald und Malibu: Ladebild mit fahrendem Auto, dann baut sich die Welt von Grau zur fertigen Oberfläche auf",
+    "Alpenpass und Malibu bauen sich deutlich schneller auf"
   ]
 }
