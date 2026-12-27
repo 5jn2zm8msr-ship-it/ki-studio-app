@@ -1,12 +1,13 @@
 {
-  "version": "6.0.0",
+  "version": "6.1.0",
   "huelle": 1,
-  "datei": "updates/ki-studio-6.0.0.kiupdate",
-  "sha256": "379e6fd6d89103d41fa2134489eaf9cf33f5af8239a95d7435ab65d860bd8d37",
+  "datei": "updates/ki-studio-6.1.0.kiupdate",
+  "sha256": "1222731e6e15f198e2aa305cd013e84d9725d681d602f04315ad53a0143e0d75",
   "neu": [
-    "Malibu ausgebaut: Surfhütte mit Strohdach, Klohaus, Laternen, neuer Parkplatz und Durchgänge zum Strand",
-    "Apple Vision Pro: Auto und Welt in der Brille ansehen",
-    "iPhone: Wald, Malibu und Alpenpass laden leichter",
-    "Startbildschirm aufgeräumt, seltene Welten unter Weitere Welten"
+    "3D Viewer neu: Fahren auf der Brücke, in der Stadt und in der Galerie, dazu Sticker, Farbwähler, Stimmungen und Lens Flares",
+    "Fotostudio: dein Modell in einem begehbaren Raum ausleuchten und fotografieren",
+    "Builder (Beta) unter Architektur: eigene Umgebung bauen, auch mit Haus aus Plänen",
+    "Malibu mit Campern, Foodtruck und Felswänden",
+    "Welten öffnen schneller"
   ]
 }
