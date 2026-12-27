@@ -1,13 +1,15 @@
 {
-  "version": "6.1.0",
+  "version": "6.2.0",
   "huelle": 1,
-  "datei": "updates/ki-studio-6.1.0.kiupdate",
-  "sha256": "1222731e6e15f198e2aa305cd013e84d9725d681d602f04315ad53a0143e0d75",
+  "datei": "updates/ki-studio-6.2.0.kiupdate",
+  "sha256": "14bc83702f0c92ed2349e4e127b7405b1abb21b615d2549e8baf4f99799a8a90",
   "neu": [
-    "3D Viewer neu: Fahren auf der Brücke, in der Stadt und in der Galerie, dazu Sticker, Farbwähler, Stimmungen und Lens Flares",
-    "Fotostudio: dein Modell in einem begehbaren Raum ausleuchten und fotografieren",
-    "Builder (Beta) unter Architektur: eigene Umgebung bauen, auch mit Haus aus Plänen",
-    "Malibu mit Campern, Foodtruck und Felswänden",
-    "Welten öffnen schneller"
+    "Neue Startseite: Ebenenwerk und Formwerk (bisher KI-Studio) mit eigenem Logo, eigene Übersichten für Architektur und Produktdesign",
+    "3D Viewer: Kamera in allen Welten frei, Start mit 25 mm, ruhigere Pfeiltasten, kräftigere Bremse und sanfter Rückwärtsgang",
+    "Malibu überarbeitet, Camper, Foodtruck und Surfstand lassen sich ausblenden, Verkehr einstellbar",
+    "Wald mit Gras aus einzelnen Halmen, Staub kommt von allen vier Rädern",
+    "Lens Flare mit Sonne und Autolichtern zugleich",
+    "3D in 2D: Ebenen verschieben, skalieren und duplizieren, aufs Modell malen, Kamerafahrt per Rechtsklick",
+    "Strg+D hebt die Auswahl auf, Strg+J dupliziert"
   ]
 }
