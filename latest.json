@@ -1,15 +1,17 @@
 {
-  "version": "6.2.0",
+  "version": "6.3.0",
   "huelle": 1,
-  "datei": "updates/ki-studio-6.2.0.kiupdate",
-  "sha256": "14bc83702f0c92ed2349e4e127b7405b1abb21b615d2549e8baf4f99799a8a90",
+  "datei": "updates/ki-studio-6.3.0.kiupdate",
+  "sha256": "f3a66e505cf7db62ef9f1c230185701cee5498c8fc079264d4f07432b615bd47",
   "neu": [
-    "Neue Startseite: Ebenenwerk und Formwerk (bisher KI-Studio) mit eigenem Logo, eigene Übersichten für Architektur und Produktdesign",
-    "3D Viewer: Kamera in allen Welten frei, Start mit 25 mm, ruhigere Pfeiltasten, kräftigere Bremse und sanfter Rückwärtsgang",
-    "Malibu überarbeitet, Camper, Foodtruck und Surfstand lassen sich ausblenden, Verkehr einstellbar",
-    "Wald mit Gras aus einzelnen Halmen, Staub kommt von allen vier Rädern",
-    "Lens Flare mit Sonne und Autolichtern zugleich",
-    "3D in 2D: Ebenen verschieben, skalieren und duplizieren, aufs Modell malen, Kamerafahrt per Rechtsklick",
-    "Strg+D hebt die Auswahl auf, Strg+J dupliziert"
+    "Fast Track (Automotive): Schritt für Schritt vom Bild zum 3D-Modell bis zum fertigen Film. Was Credits kostet, startet erst mit Preis und Klick",
+    "Vektorwerk: Formen, Schrift und Logos zeichnen, neben Ebenenwerk und Formwerk",
+    "Physische Modellerstellung (Beta): Modell prüfen und für 3D-Druck oder Fräsen als STL und 3MF speichern, für den Druck auch in Bambu Studio öffnen",
+    "STEP, IGES und WIRE (Beta): öffnen und mit echten Flächen speichern. WIRE braucht Autodesk Alias auf demselben Rechner",
+    "NURBS (Beta): eine glatte Fläche mit Kontrollpunkten formen",
+    "Blender Live Sync: Speichern in Blender aktualisiert das Modell in Formwerk",
+    "Proportionen, Fotostudio und Builder überarbeitet, Vorlagen und eigene Studios speichern",
+    "Welten: Wetter mit Wind und Pfützen, Sternenhimmel, Lichtstimmungen, Wald mit Kurven und Hang, durchsichtiges Glas am Auto",
+    "Werki, der kleine Helfer unten links, gibt Tipps in Sprechblasen"
   ]
 }
