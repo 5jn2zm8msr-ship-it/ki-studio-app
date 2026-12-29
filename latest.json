@@ -1,17 +1,22 @@
 {
-  "version": "6.3.0",
+  "version": "6.4.0",
   "huelle": 1,
-  "datei": "updates/ki-studio-6.3.0.kiupdate",
-  "sha256": "f3a66e505cf7db62ef9f1c230185701cee5498c8fc079264d4f07432b615bd47",
+  "datei": "updates/ki-studio-6.4.0.kiupdate",
+  "sha256": "0eb3b790c2b72a44387dceaadd84ca04ce828197ed3ed80d9bc351d43685f1c1",
   "neu": [
-    "Fast Track (Automotive): Schritt für Schritt vom Bild zum 3D-Modell bis zum fertigen Film. Was Credits kostet, startet erst mit Preis und Klick",
+    "Fast Track (Automotive): Schritt für Schritt vom Bild zum 3D-Modell bis zum fertigen Film, mit bis zu vier Bildern vom selben Auto. Aus Skizzen werden auf Wunsch zuerst Fotos. Was Credits kostet, startet erst mit Preis und Klick",
+    "Architektur und Produktdesign haben eigene Wege, dazu das Eames House mit Garten und spiegelndem Glas",
+    "Brücke und Malibu umgebaut, die Brücke bei Nacht mit Laternenlicht. Dazu Wetter mit Wind und Pfützen, Sternenhimmel, Lichtstimmungen und Wald mit Kurven und Hang",
+    "Töne in den Welten: Lautsprecher oben rechts im 3D Viewer, ab Werk aus. Videos bekommen Ton, wenn er an ist",
     "Vektorwerk: Formen, Schrift und Logos zeichnen, neben Ebenenwerk und Formwerk",
     "Physische Modellerstellung (Beta): Modell prüfen und für 3D-Druck oder Fräsen als STL und 3MF speichern, für den Druck auch in Bambu Studio öffnen",
+    "SketchUp, Rhino und IFC (Beta): öffnen, nach SketchUp und Rhino auch speichern",
     "STEP, IGES und WIRE (Beta): öffnen und mit echten Flächen speichern. WIRE braucht Autodesk Alias auf demselben Rechner",
     "NURBS (Beta): eine glatte Fläche mit Kontrollpunkten formen",
     "Blender Live Sync: Speichern in Blender aktualisiert das Modell in Formwerk",
-    "Proportionen, Fotostudio und Builder überarbeitet, Vorlagen und eigene Studios speichern",
-    "Welten: Wetter mit Wind und Pfützen, Sternenhimmel, Lichtstimmungen, Wald mit Kurven und Hang, durchsichtiges Glas am Auto",
+    "Räder von Hand setzen: Erkennt das Programm die Räder nicht, legst du unter „Modell anpassen“, „Räder“ Zylinder um sie",
+    "Modellbibliothek im 3D Viewer und im Fotostudio rechts zum Ein- und Ausfahren, weitere Lens Flares auf Knopfdruck",
+    "Proportionen, Fotostudio und Builder überarbeitet, Vorlagen und eigene Studios speichern, durchsichtiges Glas am Auto",
     "Werki, der kleine Helfer unten links, gibt Tipps in Sprechblasen"
   ]
 }
