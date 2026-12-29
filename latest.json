@@ -1,19 +1,22 @@
 {
-  "version": "6.6.0",
+  "version": "6.6.1",
   "huelle": 1,
-  "datei": "updates/ki-studio-6.6.0.kiupdate",
-  "sha256": "b6854ae5e4a0b6bd76bea10f10d7addac3d8372d8fa562612e8d967f6880f7e3",
+  "datei": "updates/ki-studio-6.6.1.kiupdate",
+  "sha256": "8246ac881415e01defab9a7a253853b31d39ac0ab116c6377fcf9bbac32c37b0",
   "neu": [
-    "Die App heißt jetzt Werkraum, mit neuem Zeichen und Programmsymbol. Ebenenwerk bleibt der Name der Bildbearbeitung darin. Die Zählung beginnt neu: Nach dem Update steht hier Version 0.0. Deine Dateien, Schlüssel und Einstellungen bleiben",
-    "Neuer Installer „Werkraum 0.0“ für Mac und Windows zum Neuinstallieren: github.com/5jn2zm8msr-ship-it/ki-studio-app. Die App heißt dann auch auf dem Rechner Werkraum. Auf echten Rechnern noch ungeprüft. Das Update hier genügt aber für alles Neue",
-    "Folienwerk (Beta): Präsentationen mit drehbaren 3D-Modellen, öffnet und speichert PowerPoint-Dateien. Nur am Rechner, lädt beim ersten Öffnen einmal nach",
-    "Alle Welten überarbeitet: Stadt mit neuen Häusern, Platanen und Läden, Brücke, Tokio, Wald, Wüste, Alpenpass und Nürburgring mit mehr Details, Spuren in Schnee und Pfützen",
-    "Ladebalken in jeder Welt und neue Vorschaubilder",
-    "Unreal Engine (Beta): Modell unter „3D ansehen“ in Unreal öffnen, Änderungen ziehen dort nach. Bisher nur im Nachbau geprüft, noch nicht mit echtem Unreal",
-    "Apple Vision Pro (Beta): zwölf Welten mit Ton, Tageszeit und Wetter. Bisher nur mit einer nachgestellten Brille geprüft",
-    "Satzwerk (Beta) im neuen Aussehen, neue Dokumente beginnen mit A4 in Millimetern",
-    "Oberste Zeile: alle fünf Programme als Symbol, der Name erscheint beim Darüberfahren",
-    "Übersicht: Tachonadeln geben beim Darüberfahren Gas, der gewählte Weg ist an hellerem Glas zu erkennen",
-    "Die Welten zeichnen schneller, das Bild bleibt gleich. Die Startseite braucht im Leerlauf weniger Rechenleistung"
+    "Beim ersten Start erklärt dir Werki in gut einer Minute die fünf Programme. Du kannst den Film überspringen oder stumm schalten und ihn später unten auf der Startseite mit „Erklärvideo nochmal ansehen“ wieder öffnen",
+    "Claude (Beta) arbeitet jetzt in ganz Werkraum, auch in Folienwerk und Satzwerk: Auftrag in der Claude-App oder bei Werki geben. Einmal unter KI „Mit der Claude-App verbinden“ wählen. Mit der echten Claude-App noch ungeprüft",
+    "Werki ist mit verbundener KI hellblau und sprüht Funken aus den Händen, ohne KI ist er weiß",
+    "In Malibu, Stadt und auf der Brücke leben jetzt Menschen mit eigenen Geschichten, vom Heiratsantrag am Strand bis zum Straßentänzer. Unter „In der Welt“ schaltest du Details, Menschen und Verkehr einzeln an und aus",
+    "Die Stadt wirkt echter: grauer Asphalt, Gehweg aus Granitplatten, geparkte Autos, Verkehrszeichen und doppelt so viele Läden. Behoben: In der installierten App fehlten Läden, Fenster und Laub",
+    "Klick auf ein Modell zeigt Drehregler und Pfeile direkt darunter, im 3D Viewer und im Fotostudio. Modelle ziehst du jetzt aus der Bibliothek ins Bild, dort kannst du sie auch duplizieren und die Front wählen",
+    "Neue Welt „Containerhafen“: Kräne, Schiff und Kai, nachts mit Flutlicht. Lädt beim ersten Öffnen einmal nach",
+    "Folienwerk (Beta): drei Vorlagen mit drehendem Auto, der 3D Viewer als Folie, Lackfarben für Modelle",
+    "Ein 3D Viewer statt drei Ansichten: „Visualisierung GPU“ und „Visualisierung“ sind ausgeblendet. Ältere Formwerk-Ebenen öffnen weiter wie gespeichert",
+    "Fotostudio: „Umgebung“ führt zurück in alle Welten, „Material“ steht direkt in der Leiste, Hohlkehle wahlweise 270 oder 360 Grad",
+    "Fotostudio: Der Auslöser macht sofort ein Foto von dem, was du siehst. Mit dem Schalter „Raytracer“ kommt ein feineres Bild nach, dann vergleichst du beide. Das Format stellst du unten ein, Presets wechseln schneller",
+    "Vektorwerk: Bemaßung lässt sich beim DXF-Export mitnehmen, auf eigener Ebene. Ab Werk ist das aus",
+    "Behoben: Bodenschatten im Blueprint direkt nach dem Öffnen einer 3D-Ebene, „Maßansicht“ verdeckt auf schmalen Handys nichts mehr",
+    "Schon seit 0.0: Die App heißt Werkraum. Neue Installer für Mac und Windows liegen unter github.com/5jn2zm8msr-ship-it/ki-studio-app, nötig sind sie nicht, dieses Update genügt"
   ]
 }
