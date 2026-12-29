@@ -1,18 +1,19 @@
 {
-  "version": "6.5.0",
+  "version": "6.6.0",
   "huelle": 1,
-  "datei": "updates/ki-studio-6.5.0.kiupdate",
-  "sha256": "985f884bfaf58229b84ba6edb516863c96c068819b511bc2afca4133651fba95",
+  "datei": "updates/ki-studio-6.6.0.kiupdate",
+  "sha256": "b6854ae5e4a0b6bd76bea10f10d7addac3d8372d8fa562612e8d967f6880f7e3",
   "neu": [
-    "Neue Startseite in Schwarz mit neuen, leuchtenden App-Symbolen. Ein Klick führt nach Ebenenwerk, Vektorwerk, Formwerk oder Satzwerk",
-    "Satzwerk (Beta): Seiten gestalten, InDesign-Dateien (.indd, .idml) öffnen, als IDML und PDF ausgeben. Früher Stand, nur am Rechner. Lädt beim ersten Öffnen rund 22 MB nach",
-    "Neue Welt „Sacré-Cœur“ unter „Weitere Welten“: Straße, Treppen und Laternen unter der Basilika, zu jeder Tageszeit",
-    "Galerie umgebaut: echter Beton, Fels und Asphalt, Licht der Leuchten bei Nacht, kein Regen und Schnee mehr unter dem Dach",
-    "Der Nachthimmel ist in allen Welten nie mehr ganz schwarz, mit Mond, Sternen und Wolken",
-    "Übersicht mit großem Kopfbild und Erklärvideo, darauf die Wege Fast Track und Handmade",
-    "Werki erklärt den Fast Track, spricht jetzt und erzählt zu jeder Welt etwas. Stumm schalten: Lautsprecher in der Sprechblase oder Menü „Hilfe“",
-    "Blender: Der Alpenpass lässt sich wieder übergeben, die Wüste kommt mit richtigen Farben an",
-    "iPhone und iPad: verdeckte und abgeschnittene Knöpfe sind wieder frei",
-    "Rückgängig im 3D Viewer nimmt Welt- und Autowechsel wieder in einem Schritt zurück"
+    "Die App heißt jetzt Werkraum, mit neuem Zeichen und Programmsymbol. Ebenenwerk bleibt der Name der Bildbearbeitung darin. Die Zählung beginnt neu: Nach dem Update steht hier Version 0.0. Deine Dateien, Schlüssel und Einstellungen bleiben",
+    "Neuer Installer „Werkraum 0.0“ für Mac und Windows: Er wird gerade gebaut. Damit lässt sich die App neu installieren, sie heißt dann auch auf dem Rechner Werkraum. Das Update hier genügt aber, um alles Neue zu bekommen",
+    "Folienwerk (Beta): Präsentationen mit drehbaren 3D-Modellen, öffnet und speichert PowerPoint-Dateien. Nur am Rechner, lädt beim ersten Öffnen einmal nach",
+    "Alle Welten überarbeitet: Stadt mit neuen Häusern, Platanen und Läden, Brücke, Tokio, Wald, Wüste, Alpenpass und Nürburgring mit mehr Details, Spuren in Schnee und Pfützen",
+    "Ladebalken in jeder Welt und neue Vorschaubilder",
+    "Unreal Engine (Beta): Modell unter „3D ansehen“ in Unreal öffnen, Änderungen ziehen dort nach. Bisher nur im Nachbau geprüft, noch nicht mit echtem Unreal",
+    "Apple Vision Pro (Beta): zwölf Welten mit Ton, Tageszeit und Wetter. Bisher nur mit einer nachgestellten Brille geprüft",
+    "Satzwerk (Beta) im neuen Aussehen, neue Dokumente beginnen mit A4 in Millimetern",
+    "Oberste Zeile: alle fünf Programme als Symbol, der Name erscheint beim Darüberfahren",
+    "Übersicht: Tachonadeln geben beim Darüberfahren Gas, der gewählte Weg ist an hellerem Glas zu erkennen",
+    "Die Welten zeichnen schneller, das Bild bleibt gleich. Die Startseite braucht im Leerlauf weniger Rechenleistung"
   ]
 }
