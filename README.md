@@ -1,15 +1,27 @@
-# Ebenenwerk
+# Werkraum
 
-Bildbearbeitung mit Ebenen, Bild-KI und 3D-Ansicht. Frühe Testversion.
+Bildbearbeitung mit Ebenen, Vektoren, 3D, Seiten und Präsentationen in einer App. Bis Dezember 2026 hieß sie Ebenenwerk. Frühe Testversion.
 
-## [⬇ Ebenenwerk für den Mac laden](https://github.com/5jn2zm8msr-ship-it/ki-studio-app/raw/main/KI-Studio-Mac.tar.xz)
+## Werkraum 0.0 laden
 
-Für Macs mit Apple-Chip (M1 oder neuer) ab macOS 12, etwa 74 MB.
+- **[⬇ Mac](https://github.com/5jn2zm8msr-ship-it/ki-studio-app/raw/main/Werkraum-Mac.tar.xz)** für Macs mit Apple-Chip (M1 oder neuer) ab macOS 12, etwa 70 MB
+- **[⬇ Windows](https://github.com/5jn2zm8msr-ship-it/ki-studio-app/raw/main/Werkraum-Windows.exe)** für Windows 10 und 11 (64 Bit), etwa 94 MB
 
-### Einmal installieren (Mac)
-1. Die geladene Datei doppelklicken, dann „KI Studio“ in den Ordner „Programme“ ziehen und doppelklicken. (Im Ordner und im Dock heißt die App vorerst noch „KI Studio“.)
-2. macOS blockiert den ersten Start, weil die App nicht bei Apple registriert ist. Öffne **Systemeinstellungen → Datenschutz & Sicherheit** und klicke ganz unten auf **„Dennoch öffnen“**.
-3. Fragt der Mac nach dem Schlüsselbund, klicke auf „Immer erlauben“. Damit werden deine Zugangsschlüssel verschlüsselt gespeichert.
+**Noch ungeprüft:** Beide Installer liefen bisher nur im Test in der Cloud, nicht auf einem echten Mac oder Windows-Rechner. Wer die App schon hat, bekommt alles Neue auch über das Update, ohne neu zu installieren.
+
+Beim ersten Öffnen lädt Werkraum einmal die neueste Fassung (rund 50 MB). Dafür brauchst du Internet. Deine Bilder, Schlüssel und Einstellungen aus der bisherigen App bleiben erhalten.
+
+### Installieren auf dem Mac
+1. Die alte App „KI Studio“ beenden.
+2. Die geladene Datei doppelklicken und „Werkraum“ in den Ordner „Programme“ ziehen. Dort doppelklicken.
+3. macOS blockiert den ersten Start, weil die App nicht bei Apple registriert ist. Öffne **Systemeinstellungen → Datenschutz & Sicherheit** und klicke ganz unten auf **„Dennoch öffnen“**.
+4. Fragt der Mac nach dem Schlüsselbund, klicke auf „Immer erlauben“. Damit kommt Werkraum an deine gespeicherten Schlüssel.
+5. Läuft alles, kannst du „KI Studio“ aus dem Ordner „Programme“ löschen. Den Ordner „KI-Studio“ in deinem Benutzerordner behalten, dort liegen deine Ergebnisse.
+
+### Installieren unter Windows
+1. Die alte App „Ebenenwerk“ beenden.
+2. Die geladene Datei doppelklicken. Zeigt Windows einen blauen Hinweis, auf „Weitere Informationen“ und dann „Trotzdem ausführen“ klicken.
+3. Der Installer ersetzt die alte App. Eine angeheftete Verknüpfung in der Taskleiste bitte einmal neu anheften.
 
 ## Updates (Mac und Windows)
 Die App sieht beim Start hier nach und meldet sich, wenn es etwas Neues gibt. Dann: **KI → Nach Updates suchen → Update laden → Jetzt neu starten**. Neu installieren musst du nur selten, die App sagt es dir dann.
