@@ -1,27 +1,11 @@
 {
-  "version": "6.8.0",
+  "version": "6.8.1",
   "huelle": 1,
-  "datei": "updates/ki-studio-6.8.0.kiupdate",
-  "sha256": "9e98f3d6b97d3db20bd2b7d1ea9270e1d49898723aab654377f54203935cd717",
+  "datei": "updates/ki-studio-6.8.1.kiupdate",
+  "sha256": "c386c8ffa9727a03fe375858ea5562197cf36847d6f24d50bc51bccf096a9608",
   "neu": [
-    "Beta: Low Poly direkt aus dem Blueprint. Im Reiter „Blueprint“ einen Mehrseiten-Blueprint laden, Maße prüfen, „Low Poly aus Blueprint“. Rechnet auf deinem Rechner, ohne KI und ohne Kosten",
-    "3D Viewer: „Meine Kameras“. Ansicht samt Brennweite festlegen und mit einem Klick zurückspringen, in jeder Welt. Blender bekommt sie als Kameras mit",
-    "Vom Formwerk ins Ebenenwerk: komplette Szene, Fahrzeug mit Schatten oder nur das Fahrzeug auf durchsichtigem Grund, auch nachträglich umschaltbar",
-    "3D Viewer: neue Räume Lichtdecke, Samtlounge, Lichtraster und Drehbühne, dazu eine Bergwiese. Brücke, Stadt und Galerie sind ausgebaut, die Auswahl teilt sich in Indoor und Outdoor",
-    "Wetter „Nach Regen“: nasser Boden, Pfützen und Perlen auf dem Lack bei Sonne",
-    "Unter „Konten“ wählen, welche KI arbeitet: Higgsfield, Gemini oder OpenAI für Bilder, dazu weitere für den Chat. Mit echten Konten noch nicht geprüft, Preise sind Schätzungen",
-    "Probe: Rig mit Fahrer, Federung und Kameras, mit Übergabe an Blender",
-    "Maßansicht: als Zeichnung ins Vektorwerk, mit Flächen, Linien und Lack in eigenen Farben",
-    "Fotostudio: Sitzecke und Rollwagen, dazu Durchlichtschirm 110 cm und Beauty Dish 55 cm",
-    "Autoscheiben: Werkraum findet sie selbst und macht daraus durchsichtiges Glas, ändern unter „Modell anpassen“",
-    "Interior: zwei Sitze und ein Lenkrad mit einem Klick ins Auto setzen",
-    "Fast Track fragt Schritt für Schritt, nimmt eigene Ansichten und hat am Ende den Knopf „Weiterer Fast Track“",
-    "Räder: Laufflächen sind immer schwarz, größere Räder lösen sich sauber",
-    "„Modell anpassen“ springt ins Studio und danach zurück in deine Welt",
-    "Kamerafahrten: Was zwischen Kamera und Auto steht, wird weich ausgeblendet",
-    "Welten: weiche Schatten bei Regen, Palmen in Beeten im Parkhaus, das Auto wendet im Hafen von selbst",
-    "Claude steuert Werkraum schneller und stellt Welt, Uhrzeit, Wetter, Kamera und Fahren ein",
-    "Startseite, Modellbibliothek und Wartebild: bewegte Symbole, ganze Modellnamen, drehendes Logo mit Fortschritt",
-    "Behoben: Beim Öffnen des 3D Viewers ersetzt der 911 nicht mehr dein gewähltes Auto, und mehrere Bilder nacheinander haben denselben Ausschnitt"
+    "Behoben: Die neue Bergwiese ließ sich in der installierten App nicht öffnen",
+    "Low Poly aus Blueprint (Beta): Felgen, Türfugen, Griffe und Fenster kommen jetzt aus der Seitenansicht der Zeichnung",
+    "3D Viewer: Doppelklick setzt die Drehmitte"
   ]
 }
