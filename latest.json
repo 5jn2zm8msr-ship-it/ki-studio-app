@@ -1,11 +1,15 @@
 {
-  "version": "6.8.1",
+  "version": "6.9.0",
   "huelle": 1,
-  "datei": "updates/ki-studio-6.8.1.kiupdate",
-  "sha256": "c386c8ffa9727a03fe375858ea5562197cf36847d6f24d50bc51bccf096a9608",
+  "datei": "updates/ki-studio-6.9.0.kiupdate",
+  "sha256": "dc26480d4ece64828d0aacb182cf22476914c58ca07255e6801f74eda35e7048",
   "neu": [
-    "Behoben: Die neue Bergwiese ließ sich in der installierten App nicht öffnen",
-    "Low Poly aus Blueprint (Beta): Felgen, Türfugen, Griffe und Fenster kommen jetzt aus der Seitenansicht der Zeichnung",
-    "3D Viewer: Doppelklick setzt die Drehmitte"
+    "Neue Oberfläche in allen fünf Programmen: klarer, mit schwarzer Startseite und neuer Übersicht",
+    "3D Viewer: Alle Felder stehen rechts in einer Spalte, die Leiste unten bleibt immer in der Mitte",
+    "Interior mit FahrerIn und BeifahrerIn, Scheinwerfer direkt am Modell setzen, Scheiben mit Plus und Minus anpassen",
+    "Neu in den Welten: Lichtpassage, Marmorstudio, Lichtdecke in Weiß oder Schwarz",
+    "Sticker und Malen direkt auf dem Auto, auch flach in 2D",
+    "3D mit Meshy: mehr Einstellungen, einfachere Fenster und die neue Schnittstelle von Meshy",
+    "Behoben: Am iPhone fehlten die Modelle vom Mac in der Bibliothek"
   ]
 }
