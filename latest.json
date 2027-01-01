@@ -1,15 +1,15 @@
 {
-  "version": "6.9.0",
+  "version": "6.10.0",
   "huelle": 1,
-  "datei": "updates/ki-studio-6.9.0.kiupdate",
-  "sha256": "dc26480d4ece64828d0aacb182cf22476914c58ca07255e6801f74eda35e7048",
+  "datei": "updates/ki-studio-6.10.0.kiupdate",
+  "sha256": "71d553895130bf073ab02e43294f2af4deb3b96d128064b24b54fe3785fd81f4",
   "neu": [
-    "Neue Oberfläche in allen fünf Programmen: klarer, mit schwarzer Startseite und neuer Übersicht",
-    "3D Viewer: Alle Felder stehen rechts in einer Spalte, die Leiste unten bleibt immer in der Mitte",
-    "Interior mit FahrerIn und BeifahrerIn, Scheinwerfer direkt am Modell setzen, Scheiben mit Plus und Minus anpassen",
-    "Neu in den Welten: Lichtpassage, Marmorstudio, Lichtdecke in Weiß oder Schwarz",
-    "Sticker und Malen direkt auf dem Auto, auch flach in 2D",
-    "3D mit Meshy: mehr Einstellungen, einfachere Fenster und die neue Schnittstelle von Meshy",
-    "Behoben: Am iPhone fehlten die Modelle vom Mac in der Bibliothek"
+    "Neue Welt Stauwehr. Realistischer: Nürburgring, Wald, Wüste, Parkhaus und der Hafen, jetzt mit Leuchtturm",
+    "„Eigene Welt“ bei Umgebung: selbst bauen oder aus einem Bild umwandeln",
+    "Ein Import-Fenster für alle 3D-Formate, das Modell steht gleich groß im Bild",
+    "Proportion: Regler für Spurweite und Sturz, geänderte Maße in Blau",
+    "„Flächenhighlights optimieren“ glättet Beulen in Lack und Scheiben",
+    "Claude kennt Werkraum besser, einfache Abläufe gehen auch ohne Claude",
+    "Radläufe innen schwarz, feinere Rahmen um Knöpfe, kleinere Punkte bei NURBS"
   ]
 }
