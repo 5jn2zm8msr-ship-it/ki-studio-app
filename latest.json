@@ -1,15 +1,15 @@
 {
-  "version": "6.10.0",
+  "version": "6.11.0",
   "huelle": 1,
-  "datei": "updates/ki-studio-6.10.0.kiupdate",
-  "sha256": "71d553895130bf073ab02e43294f2af4deb3b96d128064b24b54fe3785fd81f4",
+  "datei": "updates/ki-studio-6.11.0.kiupdate",
+  "sha256": "7d0f389de011cd49f06ce1bc5dc3002057dc12a030017400fe3fbccee918ff04",
   "neu": [
-    "Neue Welt Stauwehr. Realistischer: Nürburgring, Wald, Wüste, Parkhaus und der Hafen, jetzt mit Leuchtturm",
-    "„Eigene Welt“ bei Umgebung: selbst bauen oder aus einem Bild umwandeln",
-    "Ein Import-Fenster für alle 3D-Formate, das Modell steht gleich groß im Bild",
-    "Proportion: Regler für Spurweite und Sturz, geänderte Maße in Blau",
-    "„Flächenhighlights optimieren“ glättet Beulen in Lack und Scheiben",
-    "Claude kennt Werkraum besser, einfache Abläufe gehen auch ohne Claude",
-    "Radläufe innen schwarz, feinere Rahmen um Knöpfe, kleinere Punkte bei NURBS"
+    "Porsche 928 und Audi TT fest in der Bibliothek, mit Glas, Interior und Personen",
+    "Drei Interiors: Porsche 992, Mission S und Audi C, dazu eine Innenkamera",
+    "„Farben“ trennt Lack, Scheiben, Reifen, Felgen und Leuchten eines Autos von selbst",
+    "Nummernschild für EU, USA und Japan, Pflasterpinsel gegen Dellen und krumme Fugen",
+    "Fast Track als Tutorial, mehrere Fast Tracks nebeneinander",
+    "Oben rechts umschalten: Simpel zeigt nur das Wichtigste, Advanced alles",
+    "Weichere Schatten, natürlichere Menschen, Bergwiese und Galerie realistischer"
   ]
 }
