@@ -1,15 +1,16 @@
 {
-  "version": "6.11.0",
+  "version": "6.12.0",
   "huelle": 1,
-  "datei": "updates/ki-studio-6.11.0.kiupdate",
-  "sha256": "7d0f389de011cd49f06ce1bc5dc3002057dc12a030017400fe3fbccee918ff04",
+  "datei": "updates/ki-studio-6.12.0.kiupdate",
+  "sha256": "c83834ae63023d8ecdf81dd5fdb29911504d9236634903bb266c24a5a97df66e",
   "neu": [
-    "Porsche 928 und Audi TT fest in der Bibliothek, mit Glas, Interior und Personen",
-    "Drei Interiors: Porsche 992, Mission S und Audi C, dazu eine Innenkamera",
-    "„Farben“ trennt Lack, Scheiben, Reifen, Felgen und Leuchten eines Autos von selbst",
-    "Nummernschild für EU, USA und Japan, Pflasterpinsel gegen Dellen und krumme Fugen",
-    "Fast Track als Tutorial, mehrere Fast Tracks nebeneinander",
-    "Oben rechts umschalten: Simpel zeigt nur das Wichtigste, Advanced alles",
-    "Weichere Schatten, natürlichere Menschen, Bergwiese und Galerie realistischer"
+    "Scharfes Bild in allen Welten, auch wenn sich dort etwas bewegt",
+    "„Räder lösen“ und „Räder anpassen“: das Radhaus bleibt am Auto, das Original bleibt erhalten",
+    "„Proportion“ mit großen Quadraten, Maße in Millimetern zum Eintippen",
+    "Scheiben reichen bis zur Wagenfarbe, der Porsche 928 hat eine große Heckscheibe",
+    "Nach einem Foto: „In Ebenenwerk zeigen“ oder „Download“",
+    "Übersicht von Formwerk größer, Fast Track einfacher, Geändertes ist blau",
+    "Lichtdecke und Schaumstudio mit Platz für drei Autos, Parkhaus-Hof und Malibu überarbeitet",
+    "Blender: Schaumstudio, Personen und Licht kommen vollständig mit"
   ]
 }
